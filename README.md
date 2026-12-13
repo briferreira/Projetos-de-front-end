@@ -1,4 +1,4 @@
-# projetos-html-css-js
+# Projetos-html-css
 ## Projetos realizados na faculdade durante as aulas de sobre front-end, contendo HTML, CSS
 
 Este repositório reúne diferentes exercícios práticos desenvolvidos para treinar a estruturação de páginas web, criação de tabelas e formulários em HTML. Cada arquivo funciona de forma independente.
