@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de contato</title>
+</head>
+<style> 
+       body { 
+            background-color:rgb(165, 101, 42);
+        }
+        h1, h3, div, button {
+            text-align: center;
+        }
+        button {
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+
+<body>
+    <h1>Formulário de Contato</h1>
+    <h3>Preencha todos os campos</h3>
+    <hr style="height: 2px; background-color: black; border: none; margin-bottom: 10px;">
+    <form id = "Inscricao">
+            <div style="margin-bottom: 10px;">
+                <label for = "nome" class = "form-label">Nome</label>
+                  <input id = "nome" name = "nome" type = "text" minlength = "3" required>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label for = "email" class = "form-label">E-mail</label>
+                  <input id = "email" name = "email" type = "email" minlength = "3" required>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label for = "assunto" class = "form-label">Assunto</label>
+                <select id = "assunto" name = "assunto" class="form-select" minlength = "3" required>
+                   <option value="">Selecione...</option>
+                   <option value="">Projeto Html</option>
+                   <option value="">Projeto CSS</option>
+                   <option value="">Projeto Javascript</option>
+                </select>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label for = "mensagem" class = "form-label">Mensagem</label>
+                  <textarea id = "mensagem" name = "mensagem" type = "text" minlength = "3" rows="5" required></textarea>
+            </div>
+            <button type = "submit" class = "btn btn-success">Enviar</button>
+
+</body>
+</html>
